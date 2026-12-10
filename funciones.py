@@ -12,12 +12,12 @@ def promedio(l:list[float])->float:
     return p/len(l)
 
             
-def eliminar_mas_grande(l:list[int])->list[int]:
+def eliminar_mas_chico(l:list[int])->list[int]:
     lista : list[int] = l.copy()
-    maximo : int = l[0]
+    minimo : int = l[0]
     for i in l:
-        if i > maximo:
-            maximo = i
-    lista.remove(maximo)
+        if i < minimo:
+            minimo = i
+    lista.remove(minimo)
     return lista
 
